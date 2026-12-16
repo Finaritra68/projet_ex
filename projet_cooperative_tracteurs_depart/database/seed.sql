@@ -1,0 +1,3 @@
+-- Données de test : au moins 3 tracteurs, 3 chauffeurs,
+-- et 10 interventions réparties sur au moins 3 jours.
+-- À compléter après la création du schéma.

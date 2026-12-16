@@ -1,0 +1,7 @@
+/vendor/
+/database/*.sqlite
+/database/*.sqlite-shm
+/database/*.sqlite-wal
+/.idea/
+/.vscode/
+.DS_Store

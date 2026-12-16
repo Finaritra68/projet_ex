@@ -1,0 +1,14 @@
+{
+    "name": "cooperative/gestion-tracteurs",
+    "description": "Application de gestion d'une coopérative agricole - examen DSP6n",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+        "flightphp/core": "^3.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "app/"
+        }
+    }
+}

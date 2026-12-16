@@ -1,0 +1,7 @@
+-- Demande 1 : liste journalière des tracteurs et chauffeurs.
+-- Demande 2 : bénéfice total par tracteur.
+-- Demande 3 : bénéfice total par jour.
+-- Demande 4 : tracteurs disponibles à une date donnée.
+-- Demande 5 : salaire journalier des chauffeurs.
+-- Bonus : interventions les plus rentables par jour.
+-- Bonus : taux de pannes mensuel.

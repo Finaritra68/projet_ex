@@ -1,0 +1,2 @@
+-- Étape 1 : création des tables SQLite.
+-- Nous écrirons les CREATE TABLE ensemble.
